@@ -1,5 +1,6 @@
 ---
-description: "Review code changes from multiple perspectives with context bootstrap, depth-tier rigor, and structured findings output."
+description: "Prioritize functional code review for a PR, branch comparison, commit, local changes, or selected code using one immutable snapshot, parallel general-purpose tasks, vector-tagged findings, strictly opt-in non-functional vectors, and an optional Code Review canvas."
+argument-hint: "[target] [vectors=functional|security,rai,sssc,performance,privacy] [depth=basic|standard|comprehensive] [mode=sweep|guided]"
 ---
 
 Execute the HVE skill **code-review**.

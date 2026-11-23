@@ -1,6 +1,6 @@
 ---
 description: "Coordinate a resumable RPI session through Research, Plan, Implement, Review, and Follow-up with durable session state and RPI Workflow canvas integration. Use when a task needs multi-phase RPI lifecycle coordination."
-argument-hint: "[task=...] [mode={automatic|manual}] [phase={Research|Plan|Implement|Review|Follow-up}] [critique={standard|deep|skip}] [review={run|skip}] [subagents={auto|none}]"
+argument-hint: "[task=...] [mode={automatic|manual}] [phase={Research|Plan|Implement|Review|Follow-up}] [critique={standard|deep|skip}] [review={run|rpi-review|rpi-refine|skip}] [subagents={auto|none}]"
 ---
 
 Execute the HVE skill **rpi**.
