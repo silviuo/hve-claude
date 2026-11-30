@@ -188,9 +188,17 @@ ${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/
 │   │   └── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/coding-standards/rust/rust-tests.instructions.md
 │   ├── terraform/
 │   │   └── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/coding-standards/terraform/terraform.instructions.md
+│   ├── typescript/
+│   │   └── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/coding-standards/typescript/typescript-doc-comments.instructions.md
 │   ├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/coding-standards/python-script.instructions.md
 │   ├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/coding-standards/python-tests.instructions.md
 │   └── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/coding-standards/uv-projects.instructions.md
+├── design-thinking/
+│   └── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/design-thinking/dt-coach-telemetry.instructions.md
+├── engagement-reporting/
+│   ├── data-handling.instructions.md
+│   ├── style-guide.instructions.md
+│   └── terminology.instructions.md
 ├── experimental/                     # Experimental workflows
 │   └── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/experimental/experiment-designer.instructions.md
 ├── hve-core/                         # HVE Core workflow
@@ -203,18 +211,30 @@ ${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/
 ├── project-planning/                 # Project planning and ADRs
 │   ├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/project-planning/adr-byo-template.instructions.md
 │   ├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/project-planning/adr-handoff.instructions.md
-│   └── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/project-planning/adr-standards.instructions.md
+│   ├── adr-identity.instructions.md
+│   ├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/project-planning/adr-standards.instructions.md
+│   ├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/project-planning/backlog-guardrails.instructions.md
+│   ├── community-interaction.instructions.md
+│   └── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/project-planning/github-backlog-grooming.instructions.md
 ├── rai-planning/                     # Responsible AI planning
+│   ├── rai-identity.instructions.md
 │   └── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/rai-planning/rai-license-posture.instructions.md
 ├── security/                         # Security planning
 │   ├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/security/identity.instructions.md
 │   ├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/security/sssc-planner.instructions.md
 │   ├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/security/standards-mapping.instructions.md
+│   ├── tm7-generation-workflow.instructions.md
+│   ├── vex-generation.instructions.md
 │   └── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/security/vex-standards.instructions.md
 ├── shared/                           # Shared across packages
 │   ├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/shared/coaching-patterns.instructions.md
 │   ├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/shared/content-policy-citation.instructions.md
-│   └── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/shared/telemetry-overlay.instructions.md
+│   ├── disclaimer-language.instructions.md
+│   ├── planner-identity-base.instructions.md
+│   ├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/shared/telemetry-overlay.instructions.md
+│   └── untrusted-content-boundary.instructions.md
+├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/ci-owned-validation.instructions.md
+├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/dependency-feeds.instructions.md
 ├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/docusaurus-edits.instructions.md
 ├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/pull-request.instructions.md
 ├── ${CLAUDE_PLUGIN_ROOT}/hve/${CLAUDE_PLUGIN_ROOT}/hve/.github/instructions/skill-security-model.instructions.md
